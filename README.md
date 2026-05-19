@@ -1,16 +1,7 @@
-# perfume_store
-
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+​📝 الوصف العام للمشروع (Project General Description )
+هو تطبيق هاتف محمول متكامل يجمع بين التصميم العصري الجذاب والتقنيات السحابية الحديثة. تم تطوير التطبيق باستخدام إطار العمل Flutter ليعمل بكفاءة عالية وسلاسة على منصتي Android و iOS، مع الاعتماد على حزمة Provider لإدارة حالة التطبيق وفصل منطق العمل (Business Logic) عن واجهات المستخدم.
+​يتجاوز هذا التطبيق فكرة المتاجر التقليدية الثابتة؛ حيث تم ربطه بالكامل بالخدمات السحابية لشركة جوجل (Firebase) لتحويله إلى منصة ديناميكية تفاعلية تعمل في الوقت الفعلي (Real-time). يوفر التطبيق بيئة آمنة تتيح للمستخدمين إنشاء حساباتهم الخاصة، واستعراض تشكيلة واسعة من العطور الفاخرة المحدثة لحظياً من قاعدة البيانات، بالإضافة إلى توفير تجربة تسوق مخصصة لكل مستخدم عبر نظام مفضلة ذكي يضمن حفظ وتزامن بياناته عبر أي جهاز يستخدمه.
+​✨ الأهداف الأساسية للمشروع:
+​الأتمتة والتحول الرقمي: تحويل تجربة تصفح واقتناء العطور من مجرد واجهات عرض محلية (Mock Data) إلى نظام سحابي متكامل يسهل التحكم به وتحديثه من قِبل إدارة المتجر في أي وقت.
+​التخصيص وأمن البيانات: حماية بيانات المستخدمين وضمان خصوصيتهم عبر نظام التحقق من الهوية (Firebase Authentication)، مع تقديم تجربة مخصصة لكل عميل بناءً على تفضيلاته الشخصية.
+​المزامنة الفورية (Real-time Sync): ضمان بقاء التطبيق محدثاً بشكل دائم أمام العميل (سواء من حيث الأسعار، توفر المنتجات، أو حالة الإعجاب بالمنتج) دون الحاجة لإعادة تحميل أو تنشيط الصفحات، وذلك بالاعتماد على قاعدة بيانات (Cloud Firestore).
