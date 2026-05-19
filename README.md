@@ -1,2 +1,16 @@
-# perfume-ecommerce-flutter-firebase1
-تطبيق متجر عطور إلكتروني متكامل ومحدث لحظياً مبني باستخدام Flutter و Firebase ومعتمد على Provider لإدارة الحالة." تم تنفيذ الآتي  1-إنشاء مشروع Firebase وربطه بالتطبيق باستخدام flutterfire configure. 2-تفعيل خاصية تسجيل الدخول عبر (Email/Password). 3-برمجة شاشات (Sign Up) و (Sign In). 4-استخدام StreamBuilder لمراقبة حالة المستخدم وتنقل الشاشات تلقائياً.
+# perfume_store
+
+A new Flutter project.
+
+## Getting Started
+
+This project is a starting point for a Flutter application.
+
+A few resources to get you started if this is your first Flutter project:
+
+- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
+- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+
+For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.

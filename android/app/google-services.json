@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "630419232236",
+    "project_id": "perfume-ecommerce-flutter",
+    "storage_bucket": "perfume-ecommerce-flutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:630419232236:android:192f6a74c0d34cf6f09cc9",
+        "android_client_info": {
+          "package_name": "com.luxury.perfumes.perfume_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgo0ODFVrnZhFGPaTcpGN_iw7CbWeWxII"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
